@@ -60,7 +60,7 @@ Upcoming event{% if page.stage %} · {{ page.stage }}{% endif %}
 {%- if page.photos.size > 0 %}
 <div class="gallery">
 {%- for photo in page.photos %}
-<figure><img src="{{ photo.src | relative_url }}" alt="{{ photo.alt | escape }}" loading="lazy">{% if photo.caption %}<figcaption>{{ photo.caption }}</figcaption>{% endif %}</figure>
+<figure><a href="{{ photo.src | relative_url }}"><img src="{{ photo.src | relative_url }}" alt="{{ photo.alt | escape }}" loading="lazy"></a>{% if photo.caption %}<figcaption>{{ photo.caption }}</figcaption>{% endif %}</figure>
 {%- endfor %}
 </div>
 {%- else %}

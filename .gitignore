@@ -6,3 +6,6 @@ _site/
 # Saved web pages (e.g. a YouTube page kept for reference) must not be published
 *.htm
 *_files/
+
+# Full-size original photos stay on this PC only (web copies go in assets/images/events/)
+_originals/
