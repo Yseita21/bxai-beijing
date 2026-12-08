@@ -1,0 +1,11 @@
+{%- comment -%}
+Date of an event. Uses date_label when given (e.g. "To be announced").
+Parameters: event, format ("long" for "Sunday, 24 May 2026").
+{%- endcomment -%}
+{%- if include.event.date_label -%}
+{{ include.event.date_label }}
+{%- elsif include.format == "long" -%}
+{{ include.event.date | date: "%A, %-d %B %Y" }}
+{%- else -%}
+{{ include.event.date | date: "%-d %B %Y" }}
+{%- endif -%}

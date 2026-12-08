@@ -1,0 +1,60 @@
+---
+layout: default
+---
+{%- comment -%}
+The lists below are built from the files in _events/.
+Do not add event cards here by hand.
+{%- endcomment -%}
+{%- assign upcoming = site.events | where: "status", "upcoming" | sort: "date" -%}
+{%- assign past = site.events | where: "status", "past" | sort: "date" | reverse -%}
+
+<section class="intro" aria-labelledby="intro-title">
+<div class="eyebrow">{{ site.hero.eyebrow }}</div>
+<h1 id="intro-title">{{ site.hero.heading }}</h1>
+<p>{{ site.hero.text }}</p>
+</section>
+
+<section id="upcoming" aria-labelledby="upcoming-title">
+<div class="section-head"><h2 id="upcoming-title">Upcoming {% if upcoming.size > 1 %}events{% else %}event{% endif %}</h2><small>Next gathering</small></div>
+{%- if upcoming.size == 0 %}
+<p class="empty-note">Stay tuned for our next event. Details will be shared in the WeChat group.</p>
+{%- endif %}
+{%- for event in upcoming %}
+<a class="feature" href="{{ event.url | relative_url }}">
+<div class="feature-poster">{% include poster.html event=event class="feature-img" %}</div>
+<div class="event-info">
+{%- if event.stage %}<span class="status">{{ event.stage }}</span>{% endif %}
+<h3>{{ event.title }}</h3>
+<p>{{ event.summary }}</p>
+<dl class="meta">
+<div><dt>When</dt><dd>{% include event-date.html event=event %}{% if event.time %} · {{ event.time }}{% endif %}</dd></div>
+<div><dt>Where</dt><dd>{{ event.venue | default: "To be announced" }}</dd></div>
+</dl>
+{%- if event.rsvp %}<p class="notice">{{ event.rsvp }}</p>{% endif %}
+<span class="card-link">View event details →</span>
+</div>
+</a>
+{%- endfor %}
+</section>
+
+<section id="past" class="archive" aria-labelledby="past-title">
+<div class="section-head"><h2 id="past-title">Past events</h2><small>Activity archive</small></div>
+{%- if past.size == 0 %}
+<p class="empty-note">Our event records will appear here.</p>
+{%- endif %}
+{%- assign years = past | group_by_exp: "event", "event.date | date: '%Y'" %}
+{%- for year in years %}
+<h3 class="year">{{ year.name }}</h3>
+{%- for event in year.items %}
+<a class="past" href="{{ event.url | relative_url }}">
+{% include poster.html event=event class="past-img" lazy=true %}
+<div>
+<div class="date"><time datetime="{{ event.date | date: '%Y-%m-%d' }}">{% include event-date.html event=event %}</time>{% if event.category %} · {{ event.category }}{% endif %}</div>
+<h4>{{ event.title }}</h4>
+<p>{{ event.venue }}</p>
+<span class="card-link">View event recap &amp; photos →</span>
+</div>
+</a>
+{%- endfor %}
+{%- endfor %}
+</section>

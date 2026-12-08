@@ -1,0 +1,9 @@
+{%- comment -%}
+Poster of an event, or a plain block when there is no poster yet.
+Parameters: event, class, lazy (true to load the image only when scrolled to).
+{%- endcomment -%}
+{%- if include.event.poster -%}
+<img class="{{ include.class }}" src="{{ include.event.poster | relative_url }}" alt="{{ include.event.poster_alt | default: include.event.title | escape }}"{% if include.lazy %} loading="lazy"{% endif %}>
+{%- else -%}
+<div class="poster-placeholder {{ include.class }}" aria-hidden="true"><span>{{ include.event.title }}</span><small>Poster coming soon</small></div>
+{%- endif -%}

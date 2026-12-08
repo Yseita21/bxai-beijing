@@ -1,0 +1,8 @@
+_site/
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
+
+# Saved web pages (e.g. a YouTube page kept for reference) must not be published
+*.htm
+*_files/

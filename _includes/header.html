@@ -1,0 +1,10 @@
+<header class="nav">
+<a class="wordmark" href="{{ '/' | relative_url }}" aria-label="{{ site.title | escape }} home">
+{%- if site.logo %}<img class="logo" src="{{ site.logo | relative_url }}" alt="">{% endif %}
+<span class="brand-text">{{ site.short_title }}<small>{{ site.chapter_label }}</small></span>
+</a>
+<nav class="navlinks" aria-label="Main navigation">
+<a href="{{ '/' | relative_url }}#upcoming">Upcoming</a>
+<a href="{{ '/' | relative_url }}#past">Past events</a>
+</nav>
+</header>

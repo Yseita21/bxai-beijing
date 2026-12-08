@@ -1,0 +1,72 @@
+---
+layout: default
+---
+{%- if page.status == "past" -%}
+  {%- assign section_id = "past" -%}
+  {%- assign section_name = "Past events" -%}
+{%- else -%}
+  {%- assign section_id = "upcoming" -%}
+  {%- assign section_name = "Upcoming" -%}
+{%- endif -%}
+<div class="breadcrumb"><a href="{{ '/' | relative_url }}">Home</a> / <a href="{{ '/' | relative_url }}#{{ section_id }}">{{ section_name }}</a> / {{ page.title }}</div>
+
+<section class="intro detail-intro">
+<div class="eyebrow">
+{%- if page.status == "past" -%}
+{{ page.category | default: "Past event" }} · {% include event-date.html event=page %}
+{%- else -%}
+Upcoming event{% if page.stage %} · {{ page.stage }}{% endif %}
+{%- endif -%}
+</div>
+<h1>{{ page.title }}</h1>
+<p>{{ page.venue | default: site.location }}</p>
+</section>
+
+<article class="detail-layout">
+<div>
+{% include poster.html event=page class="detail-poster" %}
+{%- if page.poster %}<p class="poster-note">{% if page.poster_draft %}Draft event poster{% else %}Event poster{% endif %}</p>{% endif %}
+</div>
+<div class="detail-copy">
+<h2>About the event</h2>
+{{ content }}
+<dl class="meta">
+<div><dt>Date</dt><dd>{% include event-date.html event=page format="long" %}</dd></div>
+{%- if page.time %}
+<div><dt>Time</dt><dd>{{ page.time }}</dd></div>
+{%- endif %}
+<div><dt>Venue</dt><dd>{{ page.venue | default: "To be announced" }}</dd></div>
+{%- if page.participants %}
+<div><dt>Participants</dt><dd>{{ page.participants }}</dd></div>
+{%- endif %}
+</dl>
+{%- if page.schedule %}
+<h2>Event schedule</h2>
+<ul class="schedule">
+{%- for row in page.schedule %}
+<li><time>{{ row.time }}</time><span>{{ row.item }}</span></li>
+{%- endfor %}
+</ul>
+{%- endif %}
+{%- if page.rsvp and page.status != "past" %}
+<p class="notice">{{ page.rsvp }}</p>
+{%- endif %}
+</div>
+</article>
+
+{%- if page.status == "past" %}
+<section class="detail-section" id="photos">
+<h2>Event photos</h2>
+{%- if page.photos.size > 0 %}
+<div class="gallery">
+{%- for photo in page.photos %}
+<figure><img src="{{ photo.src | relative_url }}" alt="{{ photo.alt | escape }}" loading="lazy">{% if photo.caption %}<figcaption>{{ photo.caption }}</figcaption>{% endif %}</figure>
+{%- endfor %}
+</div>
+{%- else %}
+<div class="gallery-empty">Event photos will be added here.</div>
+{%- endif %}
+</section>
+{%- endif %}
+
+<a class="back-link" href="{{ '/' | relative_url }}#{{ section_id }}">← Back to {{ section_name | downcase }}</a>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 465" width="400" height="465" role="img" aria-label="Draft poster: Let's make dumplings">
+<rect width="400" height="465" fill="#f7e9d6"/>
+<g fill="#923d2d" font-family="system-ui, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="0.6">
+<text x="30" y="44">BXAI BEIJING CHAPTER</text>
+<text x="370" y="44" text-anchor="end">NEXT EVENT</text>
+</g>
+<g fill="#923d2d" font-family="Georgia, 'Times New Roman', serif" font-size="52" font-weight="700" letter-spacing="-2.6">
+<text x="28" y="112">Let's make</text>
+<text x="28" y="164">dumplings.</text>
+</g>
+<text x="30" y="198" fill="#923d2d" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="16" letter-spacing="2">一起包饺子</text>
+<g transform="translate(50 218)" fill="none" stroke="#a74737" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4">
+<ellipse cx="150" cy="142" rx="130" ry="27"/>
+<path d="M32 135 Q53 82 78 78 Q102 71 125 130 Q88 153 32 135Z" fill="#f8d5a5"/>
+<path d="M42 125 Q65 91 79 84 Q97 99 113 127 M55 117L62 104 M70 111L78 91 M86 112L86 95 M99 119L94 107"/>
+<path d="M112 127 Q133 52 160 57 Q187 56 207 127 Q158 154 112 127Z" fill="#f8d5a5"/>
+<path d="M122 117 Q145 71 160 64 Q179 81 197 117 M137 109L144 88 M151 102L156 74 M166 102L164 76 M181 109L174 90"/>
+<path d="M190 135 Q210 81 234 79 Q255 80 276 134 Q235 151 190 135Z" fill="#f8d5a5"/>
+<path d="M201 126 Q219 93 234 85 Q253 105 264 126 M216 116L222 103 M232 112L234 92 M247 118L242 104"/>
+<path d="M94 53 Q85 43 95 33 M151 36 Q141 24 151 14 M211 52 Q201 42 211 32"/>
+<path d="M17 24l16 5m-8-13l-4 21M269 22l16 5m-8-13l-4 21"/>
+</g>
+<line x1="30" y1="410" x2="370" y2="410" stroke="#bd836f"/>
+<g fill="#923d2d" font-family="system-ui, 'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="0.5">
+<text x="30" y="430">CULTURE · FOOD · FRIENDS</text>
+<text x="370" y="430" text-anchor="end">DATE &amp; VENUE</text>
+<text x="370" y="444" text-anchor="end">TO BE ANNOUNCED</text>
+</g>
+</svg>

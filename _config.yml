@@ -1,0 +1,50 @@
+# Site settings. After editing this file, GitHub rebuilds the site automatically.
+
+title: BXAI Beijing Chapter
+short_title: BXAI Beijing
+chapter_label: Alumni Chapter
+location: Beijing, China
+description: Events and gatherings of Bai Xian scholars and alumni in Beijing.
+lang: en
+timezone: Asia/Shanghai
+
+# Text at the top of the home page
+hero:
+  eyebrow: Bai Xian Asia Institute · Beijing Chapter
+  heading: Building bridges across cultures, here in Beijing.
+  text: Volunteer days, cultural exchanges and shared meals that bring BX scholars and alumni in Beijing together.
+
+# Logo shown next to the name in the header.
+# Put the image in assets/images/ and write its path, e.g. /assets/images/logo.png
+# logo.png is a trimmed copy of assets/images/LOGO/LOGO1.png with a transparent background.
+logo: /assets/images/logo.png
+
+footer_note: Ideas for our next event? Share them in our WeChat group.
+
+# Keep search engines from listing the site. Set to false to allow it.
+noindex: true
+
+# Publishing address.
+#   https://<account>.github.io/<repository>/  -> baseurl: "/<repository>"
+#   https://<account>.github.io/  (repository named <account>.github.io) -> baseurl: ""
+url: "https://yseita21.github.io"
+baseurl: "/bxai-beijing"
+
+# Events live in _events/, one file per event.
+collections:
+  events:
+    output: true
+    permalink: /events/:name/
+
+defaults:
+  - scope:
+      path: ""
+      type: events
+    values:
+      layout: event
+
+# Publish events even if their date is in the future.
+future: true
+
+exclude:
+  - README.md
