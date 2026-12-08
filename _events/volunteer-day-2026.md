@@ -27,38 +27,26 @@ photos:
     alt: Scholars practising frisbee throws in pairs
     caption: Passing practice
   - src: /assets/images/events/2026_volunteer_frisbee/photo-04.jpg
-    alt: Volunteers with litter pickers and rubbish bags beside the fence
-    caption: Starting the clean-up
-  - src: /assets/images/events/2026_volunteer_frisbee/photo-05.jpg
     alt: A volunteer picking up litter along the fence
     caption: Along the fence
-  - src: /assets/images/events/2026_volunteer_frisbee/photo-06.jpg
+  - src: /assets/images/events/2026_volunteer_frisbee/photo-05.jpg
     alt: Volunteers collecting litter into a black bag
     caption: Filling the bags
-  - src: /assets/images/events/2026_volunteer_frisbee/photo-07.jpg
-    alt: Volunteers walking the park path with litter pickers
-    caption: Into the park
-  - src: /assets/images/events/2026_volunteer_frisbee/photo-08.jpg
-    alt: Volunteers picking up litter on a park path
+  - src: /assets/images/events/2026_volunteer_frisbee/photo-06.jpg
+    alt: Volunteers carrying a rubbish bag along a park path
     caption: Clearing the paths
-  - src: /assets/images/events/2026_volunteer_frisbee/photo-09.jpg
-    alt: A group of volunteers walking through the park with rubbish bags
-    caption: Clean-up in progress
-  - src: /assets/images/events/2026_volunteer_frisbee/photo-10.jpg
+  - src: /assets/images/events/2026_volunteer_frisbee/photo-07.jpg
     alt: Two volunteers picking up litter among the trees
     caption: Under the trees
-  - src: /assets/images/events/2026_volunteer_frisbee/photo-11.jpg
+  - src: /assets/images/events/2026_volunteer_frisbee/photo-08.jpg
     alt: A private dining room with a round table set for dinner
     caption: Dinner is ready
-  - src: /assets/images/events/2026_volunteer_frisbee/photo-12.jpg
+  - src: /assets/images/events/2026_volunteer_frisbee/photo-09.jpg
     alt: A tiered stand of small desserts on the dinner table
     caption: Desserts
-  - src: /assets/images/events/2026_volunteer_frisbee/photo-13.jpg
+  - src: /assets/images/events/2026_volunteer_frisbee/photo-10.jpg
     alt: A plate of sliced roast duck with sauces and garnishes
     caption: Roast duck
-  - src: /assets/images/events/2026_volunteer_frisbee/photo-14.jpg
-    alt: Scholars and alumni smiling around the dinner table
-    caption: Group dinner
 ---
 On 24 May 2026, BX scholars and alumni gathered at Shucun Park for frisbee, litter picking and a group dinner.
 
