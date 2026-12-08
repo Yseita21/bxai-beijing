@@ -72,7 +72,12 @@ URL（ファイル名）は変えない。WeChat に貼ったリンクが切れ�
 
 ## 公開（GitHub Pages）
 
-このフォルダーの中身を、リポジトリのいちばん上に置く。
+- 公開先：https://yseita21.github.io/bxai-beijing/
+- リポジトリ：https://github.com/Yseita21/bxai-beijing （公開）
+- `main` に送ると、GitHub が1〜2分で組み立て直して公開する。中国から送るときは `git -c http.version=HTTP/1.1 push`（途中で切れることがあるため。失敗したら再送する）
+- 手元のフォルダーは個人サイトのフォルダーの中にあるが、個人サイトとは別のリポジトリ。個人サイト側では `.git/info/exclude` で除外してある
+
+新しく別の場所で公開し直すときは、このフォルダーの中身をリポジトリのいちばん上に置く。
 
 1. `_config.yml` の `baseurl` を公開先に合わせる
    - `https://<アカウント名>.github.io/<リポジトリ名>/` で公開するなら `baseurl: "/<リポジトリ名>"`
